@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Space_Grotesk, Marcellus } from "next/font/google";
 import Script from "next/script";
@@ -50,6 +51,7 @@ export const metadata: Metadata = {
   },
   other: {
     "dns-prefetch": "https://avl-ksa.com",
+    "facebook-domain-verification": "428eix0l138xto1qbdpzpc8oqjim4e",
   },
 };
 
