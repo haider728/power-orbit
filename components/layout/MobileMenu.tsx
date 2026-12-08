@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import Link from "next/link";
 import SiteLogo from "@/components/elements/SiteLogo";
@@ -194,7 +193,7 @@ export default function MobileMenu({ isSidebar, handleMobileMenu }: MobileMenuPr
           <div className="mobile-nav__top">
             <div className="mobile-nav__social">
               <Link href="#" className="fab fa-twitter"></Link>
-              <Link href="#" className="fab fa-facebook-square"></Link>
+              <Link href="https://www.facebook.com/profile.php?id=61596267987720" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="fab fa-facebook-square"></Link>
               <Link href="#" className="fab fa-pinterest-p"></Link>
               <Link href="#" className="fab fa-instagram"></Link>
             </div>
