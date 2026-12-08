@@ -159,7 +159,7 @@ export default function Footer1() {
                   <h4 className="site-footer-two__social-title">{t("siteFooter.followUs")}</h4>
                   <div className="site-footer-two__social-box-inner">
                     <Link
-                      href="https://www.facebook.com/profile.php?id=61573312211567"
+                      href="https://www.facebook.com/profile.php?id=61596267987720"
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label="Facebook"
