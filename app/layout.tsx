@@ -35,7 +35,7 @@ const marcellus = Marcellus({
 
 export const metadata: Metadata = {
   title: {
-    default: "Power Orbit",
+    default: "Power Orbit | Fleet Management and IoT Solutions in Saudi Arabia",
     template: "%s | Power Orbit",
   },
   description:
