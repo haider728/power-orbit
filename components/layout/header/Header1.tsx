@@ -35,7 +35,7 @@ export default function Header1({ scroll, handleMobileMenu, handleSidebar }: Hea
                             <i className="icon-search-mail"></i>
                         </div>
                         <div className="text">
-                            <p><Link href="mailto:example@domain.com">haidermanzer728@gmail.comm</Link>
+                            <p><Link href="mailto:info@eagle-iot.com">info@eagle-iot.com</Link>
                             </p>
                         </div>
                     </li>
