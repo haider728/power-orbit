@@ -41,7 +41,7 @@ export default function Header2({
                 </div>
                 <div className="text">
                   <p>
-                    <Link href="mailto:example@domain.com">info@eagle-iot.com</Link>
+                    <Link href="mailto:info@eagle-iot.com">info@eagle-iot.com</Link>
                   </p>
                 </div>
               </li>
