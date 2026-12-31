@@ -37,7 +37,7 @@ export default function Header3({ scroll, handleMobileMenu }: Header3Props) {
                                 <i className="icon-search-mail"></i>
                             </div>
                             <div className="text">
-                                <p><Link href="mailto:example@domain.com">e@domain.com</Link>
+                                <p><Link href="mailto:info@eagle-iot.com">info@eagle-iot.com</Link>
                                 </p>
                             </div>
                         </li>
